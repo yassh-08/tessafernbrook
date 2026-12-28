@@ -4,218 +4,600 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Tessa Fernbrook — Pippin &amp; Clover's Glasshouse Coloring Book</title>
-  <meta name="description" content="Official author site of Tessa Fernbrook. Discover Pippin &amp; Clover's Glasshouse — a cozy four-season bold and easy coloring story with 50 single-sided pages. Download 3 free printable pages!" />
+  <meta
+    name="description"
+    content="Official author site of Tessa Fernbrook. Discover Pippin &amp; Clover's Glasshouse — a cozy four-season bold and easy coloring story with 50 single-sided pages. Download 3 free printable pages!"
+  />
+  <link rel="canonical" href="https://tessafernbrook.me/" />
 
   <!-- Open Graph -->
   <meta property="og:title" content="Pippin &amp; Clover's Glasshouse — by Tessa Fernbrook" />
-  <meta property="og:description" content="A cozy cottagecore coloring story with 50 bold and easy pages of woodland friends through four seasons. Get 3 free printable coloring pages!" />
+  <meta
+    property="og:description"
+    content="A cozy cottagecore coloring story with 50 bold and easy pages of woodland friends through four seasons. Get 3 free printable coloring pages!"
+  />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://tessafernbrook.me/" />
   <meta property="og:image" content="https://tessafernbrook.me/assets/cover-book01.webp" />
 
-  <!-- Fonts -->
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pippin &amp; Clover's Glasshouse — by Tessa Fernbrook" />
+  <meta
+    name="twitter:description"
+    content="A cozy cottagecore coloring story with 50 bold and easy pages of woodland friends through four seasons. Get 3 free printable coloring pages!"
+  />
+  <meta name="twitter:image" content="https://tessafernbrook.me/assets/cover-book01.webp" />
+
+  <!-- Editorial Cottagecore Typography (Fraunces + Hanken Grotesk) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500;600;700&family=Sniglet:wght@400;800&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Hanken+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
 
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-header">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Top Announcement Strip -->
+  <div class="announcement-bar" role="region" aria-label="Book edition notice">
+    <p>
+      Cozy Botanical &amp; Cottagecore Series &nbsp;&middot;&nbsp; 8.5 &times; 8.5 in Paperback &nbsp;&middot;&nbsp; 50 Single-Sided Pages (104 Total) &nbsp;&middot;&nbsp; Matte Cover
+    </p>
+  </div>
+
+  <!-- Sticky Editorial Header -->
+  <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="#" class="brand">Tessa Fernbrook</a>
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#book">The Book</a>
-        <a href="#preview">Preview</a>
-        <a href="#free-pages">Free Pages</a>
-        <a href="#about">About</a>
+      <a href="#top" class="brand" aria-label="Tessa Fernbrook home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 25V12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            <path d="M14 14C14 8.5 18.5 4.5 24 4.5C24 10 20 14 14 14Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+            <path d="M14 17C14 12.2 10 8.5 5 8.5C5 13.5 8.5 17 14 17Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand-text">Tessa Fernbrook</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#book">The Book</a></li>
+          <li><a href="#preview">Look Inside</a></li>
+          <li><a href="#specifications">Specifications</a></li>
+          <li><a href="#free-pages">Free Pages</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="#free-pages"
+          class="btn btn-primary btn-sm"
+          data-amazon-cta
+          data-amazon-label="Order on Amazon"
+        >
+          Get 3 Free Pages
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#book">The Book</a></li>
+          <li><a href="#preview">Look Inside</a></li>
+          <li><a href="#specifications">Specifications</a></li>
+          <li><a href="#free-pages">Free Pages</a></li>
+          <li><a href="#about">About Tessa</a></li>
+        </ul>
+        <a
+          href="#free-pages"
+          class="btn btn-primary btn-block"
+          data-amazon-cta
+          data-amazon-label="Buy on Amazon"
+        >
+          Get 3 Free Coloring Pages
+        </a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <!-- Hero Section -->
-    <section id="book" class="hero">
+    <section id="book" class="hero" aria-labelledby="hero-title">
       <div class="container hero-grid">
-        <div class="hero-cover-wrap">
-          <div class="book-frame">
-            <img
-              src="assets/cover-book01.webp"
-              alt="Front cover of Pippin &amp; Clover's Glasshouse coloring book by Tessa Fernbrook"
-              width="1000"
-              height="1000"
-              loading="eager"
-            />
-          </div>
-        </div>
-
-        <div class="hero-copy">
-          <span class="series-badge">Cozy Botanical &amp; Cottagecore Series &bull; Book 1</span>
-          <h1>Pippin &amp; Clover's Glasshouse</h1>
-          <p class="subtitle">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Cozy Botanical &amp; Cottagecore Series &middot; Book 1</p>
+          <h1 id="hero-title" class="display-title">
+            Pippin &amp; Clover's <em>Glasshouse</em>
+          </h1>
+          <p class="hero-subtitle">
             A cozy cottagecore coloring story with 50 bold and easy pages of woodland friends through four seasons.
           </p>
-          <p class="lead">
+          <p class="hero-lead">
             Follow <strong>Pippin</strong> the hedgehog gardener, <strong>Clover</strong> the lop-eared bunny, and <strong>Mochi</strong> the tiny garden frog as they plant, tend, harvest, and gather inside their warm sunlit glasshouse—told completely without words so you can unwind at your own pace.
           </p>
 
-          <div class="cta-row">
+          <div class="hero-cta-row">
             <a id="amazon-cta" href="#free-pages" class="btn btn-primary">
               Coming Soon on Amazon — Get Free Pages Meanwhile
             </a>
-            <a href="#free-pages" class="btn btn-secondary">
+            <a href="#free-pages" class="btn btn-outline-stone">
               Get 3 Free Coloring Pages
             </a>
           </div>
 
-          <ul class="highlights" aria-label="Book details">
-            <li><span class="dot" aria-hidden="true"></span>50 Single-Sided Pages</li>
-            <li><span class="dot" aria-hidden="true"></span>8.5&Prime; &times; 8.5&Prime; Cozy Trim</li>
-            <li><span class="dot" aria-hidden="true"></span>Bold &amp; Easy Thick Lines</li>
-            <li><span class="dot" aria-hidden="true"></span>Four-Season Story</li>
-          </ul>
+          <dl class="hero-meta" aria-label="Book details">
+            <div class="hero-meta-item">
+              <dt>Illustrations</dt>
+              <dd>50 Single-Sided Pages</dd>
+            </div>
+            <div class="hero-meta-item">
+              <dt>Format &amp; Trim</dt>
+              <dd>8.5&Prime; &times; 8.5&Prime; Cozy Trim</dd>
+            </div>
+            <div class="hero-meta-item">
+              <dt>Linework</dt>
+              <dd>Bold &amp; Easy Thick Lines</dd>
+            </div>
+            <div class="hero-meta-item">
+              <dt>Narrative</dt>
+              <dd>Four-Season Story</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Real 8.5 x 8.5 Square Paperback Cover Stage -->
+        <div class="hero-stage reveal">
+          <div class="book-stage-backdrop">
+            <span class="stage-tag">8.5 &times; 8.5 in Matte Paperback</span>
+
+            <div class="book-mockup">
+              <div class="book-pages-edge" aria-hidden="true"></div>
+              <div class="book-front">
+                <div class="book-spine-crease" aria-hidden="true"></div>
+                <img
+                  src="assets/cover-book01.webp"
+                  alt="Front cover of Pippin &amp; Clover's Glasshouse coloring book by Tessa Fernbrook"
+                  class="book-cover-img"
+                  width="1000"
+                  height="1000"
+                  loading="eager"
+                />
+                <div class="book-matte-sheen" aria-hidden="true"></div>
+              </div>
+            </div>
+
+            <p class="stage-caption">
+              Book 1 &middot; 104-page paperback (50 single-sided story illustrations)
+            </p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Inside the Book Preview -->
-    <section id="preview" class="preview-section">
+    <!-- Editorial Story Ribbon -->
+    <section class="story-quote-band" aria-label="Story introduction">
+      <div class="container story-quote-inner reveal">
+        <p class="story-quote">
+          &ldquo;A sunlit conservatory, three small woodland friends, and four gentle seasons waiting for your favorite markers and pencils.&rdquo;
+        </p>
+        <p class="story-quote-sub">
+          Told completely without words across 50 single-sided black-and-white illustrations so every page feels calm, open, and unhurried.
+        </p>
+      </div>
+    </section>
+
+    <!-- "Look Inside" Sample Gallery -->
+    <section id="preview" class="section gallery-section" aria-labelledby="gallery-title">
       <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Peek Inside</span>
-          <h2>One Glasshouse, Four Gentle Seasons</h2>
-          <p>
-            Every page features chunky, relaxing outlines inside a neat rounded border—perfect for alcohol markers, colored pencils, or cozy evenings with tea.
+        <div class="section-header-split reveal">
+          <div>
+            <p class="eyebrow">Peek Inside</p>
+            <h2 id="gallery-title" class="section-title">
+              One glasshouse, four gentle <em>seasons</em>
+            </h2>
+          </div>
+          <p class="section-intro">
+            Every page features chunky, relaxing outlines inside a neat rounded border—perfect for alcohol markers, colored pencils, or cozy evenings with tea. Click any page to inspect it up close.
           </p>
         </div>
 
-        <div class="preview-grid">
-          <article class="preview-card">
-            <div class="preview-img-wrap">
-              <img
-                src="assets/preview-spring.webp"
-                alt="Spring coloring page preview showing Pippin, Clover, and Mochi planting the heart pot"
-                width="800"
-                height="800"
-                loading="lazy"
-              />
-            </div>
-            <h3>Spring</h3>
-            <p>Pippin, Clover, and Mochi plant a tiny seed inside their favorite heart-stamped terracotta pot.</p>
+        <!-- Season Filter Tabs -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter coloring pages by season">
+          <button class="pill-tab is-active" type="button" role="tab" aria-selected="true" data-filter="all">
+            All Preview Pages (3)
+          </button>
+          <button class="pill-tab" type="button" role="tab" aria-selected="false" data-filter="spring">
+            Spring
+          </button>
+          <button class="pill-tab" type="button" role="tab" aria-selected="false" data-filter="summer">
+            Summer
+          </button>
+          <button class="pill-tab" type="button" role="tab" aria-selected="false" data-filter="autumn">
+            Autumn
+          </button>
+        </div>
+
+        <!-- Real Coloring Page Previews -->
+        <div class="gallery-grid" id="gallery-grid">
+          <article class="plate-card reveal" data-chapter="spring" data-plate-index="0">
+            <button
+              class="plate-trigger"
+              type="button"
+              aria-label="Zoom Spring coloring page preview"
+            >
+              <div class="plate-sheet">
+                <img
+                  src="assets/preview-spring.webp"
+                  alt="Spring coloring page preview showing Pippin, Clover, and Mochi planting the heart pot"
+                  class="plate-img"
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                />
+                <span class="plate-zoom-badge" aria-hidden="true">Zoom</span>
+              </div>
+              <div class="plate-meta">
+                <div class="plate-meta-top">
+                  <span class="plate-num">Season I</span>
+                  <span class="plate-chapter">Single-Sided Plate</span>
+                </div>
+                <h3 class="plate-title">Spring</h3>
+                <p class="plate-caption">
+                  Pippin, Clover, and Mochi plant a tiny seed inside their favorite heart-stamped terracotta pot.
+                </p>
+              </div>
+            </button>
           </article>
 
-          <article class="preview-card">
-            <div class="preview-img-wrap">
-              <img
-                src="assets/preview-summer.webp"
-                alt="Summer coloring page preview showing the giant bloom inside the glasshouse"
-                width="800"
-                height="800"
-                loading="lazy"
-              />
-            </div>
-            <h3>Summer</h3>
-            <p>Sunbeams spill across the potting table as the heart pot bursts into a cheerful giant bloom.</p>
+          <article class="plate-card reveal" data-chapter="summer" data-plate-index="1">
+            <button
+              class="plate-trigger"
+              type="button"
+              aria-label="Zoom Summer coloring page preview"
+            >
+              <div class="plate-sheet">
+                <img
+                  src="assets/preview-summer.webp"
+                  alt="Summer coloring page preview showing the giant bloom inside the glasshouse"
+                  class="plate-img"
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                />
+                <span class="plate-zoom-badge" aria-hidden="true">Zoom</span>
+              </div>
+              <div class="plate-meta">
+                <div class="plate-meta-top">
+                  <span class="plate-num">Season II</span>
+                  <span class="plate-chapter">Single-Sided Plate</span>
+                </div>
+                <h3 class="plate-title">Summer</h3>
+                <p class="plate-caption">
+                  Sunbeams spill across the potting table as the heart pot bursts into a cheerful giant bloom.
+                </p>
+              </div>
+            </button>
           </article>
 
-          <article class="preview-card">
-            <div class="preview-img-wrap">
-              <img
-                src="assets/preview-autumn.webp"
-                alt="Autumn coloring page preview showing the friends harvesting seeds into a glass jar"
-                width="800"
-                height="800"
-                loading="lazy"
-              />
-            </div>
-            <h3>Autumn</h3>
-            <p>Crisp leaves drift outside while the friends gather seeds into a corked jar for next spring.</p>
+          <article class="plate-card reveal" data-chapter="autumn" data-plate-index="2">
+            <button
+              class="plate-trigger"
+              type="button"
+              aria-label="Zoom Autumn coloring page preview"
+            >
+              <div class="plate-sheet">
+                <img
+                  src="assets/preview-autumn.webp"
+                  alt="Autumn coloring page preview showing the friends harvesting seeds into a glass jar"
+                  class="plate-img"
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                />
+                <span class="plate-zoom-badge" aria-hidden="true">Zoom</span>
+              </div>
+              <div class="plate-meta">
+                <div class="plate-meta-top">
+                  <span class="plate-num">Season III</span>
+                  <span class="plate-chapter">Single-Sided Plate</span>
+                </div>
+                <h3 class="plate-title">Autumn</h3>
+                <p class="plate-caption">
+                  Crisp leaves drift outside while the friends gather seeds into a corked jar for next spring.
+                </p>
+              </div>
+            </button>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Free Printable Coloring Pages -->
-    <section id="free-pages" class="freebie-section">
+    <!-- Book Specifications Section -->
+    <section id="specifications" class="section specs-section" aria-labelledby="specs-title">
       <div class="container">
-        <div class="freebie-card">
-          <div class="freebie-copy">
-            <span class="eyebrow">Free Printable Gift</span>
-            <h2>Download 3 Free Coloring Pages</h2>
-            <p>
+        <div class="specs-layout">
+          <div class="specs-intro reveal">
+            <p class="eyebrow">Edition Specifications</p>
+            <h2 id="specs-title" class="section-title">
+              Thoughtfully made for <em>unhurried</em> coloring
+            </h2>
+            <p class="body-copy">
+              Printed in a cozy 8.5 &times; 8.5 inch square paperback with single-sided black-and-white story pages throughout—ideal for alcohol markers (with a blotter sheet underneath), colored pencils, gel pens, or fine-liners.
+            </p>
+
+            <div class="stat-badge-row" aria-label="Key format highlights">
+              <div class="stat-badge">
+                <span class="stat-value">8.5&Prime;</span>
+                <span class="stat-label">Square trim</span>
+              </div>
+              <div class="stat-badge">
+                <span class="stat-value">50</span>
+                <span class="stat-label">Story scenes</span>
+              </div>
+              <div class="stat-badge">
+                <span class="stat-value">104</span>
+                <span class="stat-label">Total pages</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="specs-card reveal">
+            <h3 class="specs-card-heading">Paperback Edition Ledger</h3>
+            <dl class="specs-ledger">
+              <div class="spec-row">
+                <dt>Title</dt>
+                <dd>Pippin &amp; Clover's Glasshouse</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Series</dt>
+                <dd>Cozy Botanical &amp; Cottagecore Series &middot; Book 1</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Author</dt>
+                <dd>Tessa Fernbrook</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Format</dt>
+                <dd>Paperback, soft matte cover</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Trim Size</dt>
+                <dd>8.5 &times; 8.5 inches</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Page Count</dt>
+                <dd>104 pages (50 single-sided coloring illustrations)</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Interior Style</dt>
+                <dd>Single-sided black-and-white bold &amp; easy coloring story</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Characters</dt>
+                <dd>Pippin (hedgehog), Clover (lop-eared bunny) &amp; Mochi (garden frog)</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Free Printable Coloring Pages (Pageclip Integration Preserved) -->
+    <section id="free-pages" class="section freebie-section" aria-labelledby="freebie-title">
+      <div class="container">
+        <div class="newsletter-card reveal">
+          <div class="newsletter-copy">
+            <p class="eyebrow">Free Printable Gift</p>
+            <h2 id="freebie-title" class="section-title-sm">
+              Download 3 free <em>coloring pages</em>
+            </h2>
+            <p class="body-copy">
               Try the Spring, Summer, and Autumn scenes right away on US Letter paper—and be the first to know when <em>Pippin &amp; Clover's Glasshouse</em> goes live and when Book 2 arrives.
             </p>
           </div>
 
-          <form id="freebie-form" class="freebie-form" novalidate>
-            <div class="input-group">
-              <label for="email-input" class="sr-only">Email address</label>
-              <input
-                id="email-input"
-                name="email"
-                type="email"
-                placeholder="you@example.com"
-                autocomplete="email"
-                required
-              />
-              <button id="submit-btn" type="submit" class="btn btn-primary">
-                Unlock Free PDF
-              </button>
-            </div>
-            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
-            <p class="micro-note">No spam ever. Unsubscribe anytime.</p>
-          </form>
+          <div class="newsletter-action">
+            <form
+              id="freebie-form"
+              class="freebie-form"
+              action="https://send.pageclip.co/jLoMRjA5NPiFowjvqPvrXEUGdeQmrTWJ"
+              method="post"
+              novalidate
+            >
+              <div class="newsletter-input-group">
+                <label for="email-input" class="sr-only">Email address</label>
+                <input
+                  id="email-input"
+                  name="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                />
+                <button id="submit-btn" type="submit" class="btn btn-primary">
+                  Unlock Free PDF
+                </button>
+              </div>
+              <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+              <p class="micro-note">No spam ever. Unsubscribe anytime.</p>
+            </form>
 
-          <div id="download-box" class="download-box" hidden>
-            <div class="download-icon" aria-hidden="true">&#10003;</div>
-            <div>
-              <h3>Your free coloring pages are ready!</h3>
-              <p>Click below to download your 3-page printable PDF (US Letter, 8.5&Prime; &times; 11&Prime;).</p>
-              <a
-                id="download-pdf-link"
-                href="assets/pippin-clover-free-pages.pdf"
-                download="Pippin-and-Clover-3-Free-Coloring-Pages.pdf"
-                class="btn btn-primary"
-              >
-                Download 3-Page PDF
-              </a>
+            <div id="download-box" class="download-box" hidden>
+              <div class="download-icon" aria-hidden="true">&#10003;</div>
+              <div class="download-copy">
+                <h3>Your free coloring pages are ready!</h3>
+                <p>Click below to download your 3-page printable PDF (US Letter, 8.5&Prime; &times; 11&Prime;).</p>
+                <a
+                  id="download-pdf-link"
+                  href="assets/pippin-clover-free-pages.pdf"
+                  download="Pippin-and-Clover-3-Free-Coloring-Pages.pdf"
+                  class="btn btn-primary"
+                >
+                  Download 3-Page PDF
+                </a>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- About & Book 2 Teaser -->
-    <section id="about" class="about-section">
-      <div class="container about-grid">
-        <div class="about-card">
-          <span class="eyebrow">About the Author</span>
-          <h2>Hello, I'm Tessa Fernbrook</h2>
-          <p>
-            I create gentle, story-driven coloring books inspired by quiet mornings, warm tea mugs, sunlit greenhouses, and small woodland friendships. My goal is simple: open, inviting line art that helps busy minds slow down for a little while.
-          </p>
+    <!-- About Tessa Fernbrook & Book 2 Teaser -->
+    <section id="about" class="section author-section" aria-labelledby="author-title">
+      <div class="container author-grid">
+        <div class="author-bio-card reveal">
+          <div class="author-monogram" aria-hidden="true">
+            <svg viewBox="0 0 88 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="44" cy="44" r="41" stroke="#5C6F5D" stroke-width="1.2" />
+              <circle cx="44" cy="44" r="35" stroke="#849671" stroke-width="0.9" stroke-dasharray="3 4" />
+              <path d="M44 66V26" stroke="#243829" stroke-width="1.5" stroke-linecap="round" />
+              <path d="M44 54C34 51 28 43 27 35C35 36 41 42 44 49" fill="#DDE3CE" stroke="#243829" stroke-width="1.3" />
+              <path d="M44 48C54 45 60 37 61 29C53 30 47 36 44 43" fill="#DDE3CE" stroke="#243829" stroke-width="1.3" />
+              <circle cx="44" cy="22" r="4" fill="#F3E0D8" stroke="#C2654A" stroke-width="1.2" />
+            </svg>
+          </div>
+          <div>
+            <p class="eyebrow">About the Author</p>
+            <h2 id="author-title" class="section-title">
+              Hello, I'm Tessa <em>Fernbrook</em>
+            </h2>
+            <p class="body-copy">
+              I create gentle, story-driven coloring books inspired by quiet mornings, warm tea mugs, sunlit greenhouses, and small woodland friendships. My goal is simple: open, inviting line art that helps busy minds slow down for a little while.
+            </p>
+            <p class="author-signature">&mdash; Warmly, Tessa Fernbrook</p>
+          </div>
         </div>
 
-        <div class="teaser-card">
-          <span class="series-badge">Coming Soon</span>
-          <h3>Book 2 in the Cozy Botanical Series</h3>
-          <p>
+        <aside class="teaser-card reveal" aria-labelledby="teaser-title">
+          <span class="series-pill">Coming Soon</span>
+          <h3 id="teaser-title" class="teaser-title">Book 2 in the Cozy Botanical Series</h3>
+          <p class="body-copy">
             A brand-new season of adventures with Pippin, Clover, and Mochi is quietly sprouting behind the scenes. Join the freebie list above so you don't miss launch day!
           </p>
           <a href="#free-pages" class="text-link">Get notified when Book 2 launches &rarr;</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Deep Forest Amazon / Freebie CTA Band -->
+    <section class="cta-band" aria-labelledby="cta-band-title">
+      <div class="container cta-band-inner reveal">
+        <p class="eyebrow eyebrow-light">Pippin &amp; Clover's Glasshouse</p>
+        <h2 id="cta-band-title" class="cta-band-title">
+          Bring home a quiet corner of the <em>glasshouse</em>
+        </h2>
+        <p class="cta-band-copy">
+          8.5 &times; 8.5 in square paperback &middot; 50 single-sided bold &amp; easy illustrations (104 pages) &middot; Soft matte cover.
+        </p>
+        <div class="cta-band-actions">
+          <a
+            href="#free-pages"
+            class="btn btn-primary btn-lg"
+            data-amazon-cta
+            data-amazon-label="Buy on Amazon"
+          >
+            Download 3 Free Coloring Pages
+          </a>
+          <a href="#preview" class="btn btn-outline-light">Browse Sample Pages</a>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- Editorial Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">Pippin &amp; Clover's <em>Glasshouse</em></p>
+        <p class="footer-meta">
+          Official author site of Tessa Fernbrook &middot; Cozy Botanical &amp; Cottagecore Series.
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#book">The Book</a>
+        <a href="#preview">Look Inside</a>
+        <a href="#specifications">Specifications</a>
+        <a href="#free-pages">Free Pages</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+
+    <div class="container footer-bottom">
       <p class="footer-copy">&copy; 2026 Tessa Fernbrook. All rights reserved.</p>
       <p class="footer-privacy">
         Your email is only used for free coloring pages and new book releases — never shared or sold.
       </p>
     </div>
   </footer>
+
+  <!-- Lightbox Modal for "Look Inside" Sample Pages -->
+  <div
+    class="lightbox"
+    id="plate-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-panel" role="document">
+      <div class="lightbox-header">
+        <div>
+          <span class="lightbox-eyebrow" id="lightbox-chapter">Season I &middot; Single-Sided Plate</span>
+          <h3 class="lightbox-title" id="lightbox-title">Spring</h3>
+        </div>
+        <button class="icon-btn" type="button" aria-label="Close sample preview" data-lightbox-close>
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox-body">
+        <div class="lightbox-sheet">
+          <img id="lightbox-img" src="assets/preview-spring.webp" alt="" width="800" height="800" />
+        </div>
+        <div class="lightbox-details">
+          <p class="lightbox-caption" id="lightbox-caption"></p>
+          <p class="lightbox-print-note">
+            Single-sided black-and-white interior &middot; 8.5 &times; 8.5 in square paperback.
+          </p>
+          <div class="lightbox-controls">
+            <button class="icon-btn" type="button" id="lightbox-prev" aria-label="Previous season">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M12.5 5L7.5 10L12.5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <span class="lightbox-counter" id="lightbox-counter">1 / 3</span>
+            <button class="icon-btn" type="button" id="lightbox-next" aria-label="Next season">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <script src="config.js"></script>
   <script src="app.js"></script>
