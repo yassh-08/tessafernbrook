@@ -1142,6 +1142,115 @@ input {
 }
 
 /* ==========================================================================
+   Frequently Asked Questions Section
+   ========================================================================== */
+.faq-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  align-items: start;
+  gap: clamp(32px, 5vw, 68px);
+}
+
+.faq-intro .body-copy {
+  margin-bottom: 0;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.faq-item {
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  box-shadow: var(--shadow-soft);
+  transition: border-color 0.2s ease;
+}
+
+.faq-item[open] {
+  border-color: var(--sage);
+}
+
+.faq-question {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 20px 24px;
+  cursor: pointer;
+  font-family: var(--font-serif);
+  font-size: clamp(18px, 2vw, 21px);
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.faq-question:hover {
+  color: var(--forest);
+}
+
+.faq-icon {
+  position: relative;
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--hairline-strong);
+  background: var(--canvas);
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.faq-icon::before,
+.faq-icon::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  background-color: var(--olive);
+  transform: translate(-50%, -50%);
+  transition: transform 0.22s var(--ease), opacity 0.22s ease;
+}
+
+.faq-icon::before {
+  width: 12px;
+  height: 1.5px;
+}
+
+.faq-icon::after {
+  width: 1.5px;
+  height: 12px;
+}
+
+.faq-item[open] .faq-icon {
+  background: var(--sage-mist);
+  border-color: var(--sage);
+}
+
+.faq-item[open] .faq-icon::after {
+  transform: translate(-50%, -50%) scaleY(0);
+  opacity: 0;
+}
+
+.faq-answer {
+  padding: 0 24px 22px;
+  border-top: 1px solid var(--hairline);
+}
+
+.faq-answer p {
+  margin: 16px 0 0;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--stone);
+}
+
+/* ==========================================================================
    Deep Glasshouse Forest CTA Band
    ========================================================================== */
 .cta-band {
@@ -1390,7 +1499,8 @@ input {
   .section-header-split,
   .specs-layout,
   .author-grid,
-  .newsletter-card {
+  .newsletter-card,
+  .faq-layout {
     grid-template-columns: 1fr;
   }
 
