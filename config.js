@@ -4,7 +4,7 @@
 // 2. pageclipKey: paste your Pageclip site API key from the GitHub Student Developer Pack.
 
 window.SITE_CONFIG = {
-  amazonBook1Url: "",
+  amazonBook1Url: "https://www.amazon.com/dp/B0HY9LTWDW",
   pageclipKey: "jLoMRjA5NPiFowjvqPvrXEUGdeQmrTWJ",
   pageclipFormName: "",
   freebiePdfUrl: "assets/pippin-clover-free-pages.pdf"
